@@ -12,7 +12,7 @@ const Register = lazy(() => import("../../features/auth/ui/pages/Register.jsx"))
 const VerifyEmail = lazy(() => import("../../features/auth/ui/pages/VerifyEmail.jsx"));
 const ForgotPassword = lazy(() => import("../../features/auth/ui/pages/ForgotPassword.jsx"));
 const LandingPage = lazy(() => import("../../features/Landing/ui/pages/LandingPage.jsx"));
-const GiveFeedback = lazy(() => import("../../features/customers/ui/pages/giveFeedback.jsx"));
+const GiveFeedback = lazy(() => import("../../features/customers/ui/pages/GiveFeedback.jsx"));
 const Dashboard = lazy(() => import("../../features/dashboard/ui/pages/Dashboard.jsx"));
 const Setting = lazy(() => import("../../features/setting/ui/pages/Setting.jsx"));
 const Survey = lazy(() => import("../../features/surveys/ui/pages/Survey.jsx"));
